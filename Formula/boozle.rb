@@ -1,8 +1,8 @@
 class Boozle < Formula
   desc "Fullscreen PDF presenter with auto-advance, spiritual successor to Impressive"
   homepage "https://github.com/gethash/boozle"
-  url "https://github.com/gethash/boozle/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "99d77dd4c84ce9268e4f0d7472939030f29729176c7b127fd53850660ed85f0f"
+  url "https://github.com/gethash/boozle/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "5a893c0c6334ebaaa53239b68e84656c313347730b82c9344df9c3b5e71ead8b"
   license "Apache-2.0"
   head "https://github.com/gethash/boozle.git", branch: "main"
 
