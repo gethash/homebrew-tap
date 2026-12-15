@@ -13,6 +13,13 @@ brew tap gethash/tap
 | Formula | Description | Source |
 |---------|-------------|--------|
 | [boozle](Formula/boozle.rb) | Fullscreen PDF presenter with auto-advance, spiritual successor to Impressive | [gethash/boozle](https://github.com/gethash/boozle) |
+| [sulky](Formula/sulky.rb) | Cockpit for coding agents in git worktrees: daemon, CLI and TUI (macOS, Linux) | [gethash/sulky](https://github.com/gethash/sulky) |
+
+## Casks
+
+| Cask | Description | Source |
+|------|-------------|--------|
+| [sulky-app](Casks/sulky-app.rb) | sulky's macOS app, with the CLI inside (Apple silicon, updates itself) | [gethash/sulky](https://github.com/gethash/sulky) |
 
 ## Usage
 
